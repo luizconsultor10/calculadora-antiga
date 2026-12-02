@@ -1,0 +1,19 @@
+- [x] Retirar a descrição de unidades mantendo Taxas de Condomínio.
+- [x] PDF próprio sem endereço do site para impressão.
+- [x] Implementar login, perfis, master confirmado e gestão de usuários.
+- [x] Dados compartilhados protegidos na nuvem com importação explícita.
+- [x] Investimentos separados com entradas, saídas e saldo no relatório e Excel.
+- [x] Testar cálculos, permissões básicas e tela de primeiro acesso em computador e celular.
+- [x] Verificar lançamentos e PDF pelo acesso real: lançamento de teste somou R$ 10,00 nas receitas e no saldo final, foi excluído e os totais voltaram aos originais; PDF de 3 páginas sem endereço do site; investimentos com entrada e saída recalculando o saldo.
+- [ ] Enviar um convite real para um colega: aguarda o e-mail da pessoa que o master quer liberar.
+- [x] Unificar o relatório exibido e o PDF com o mesmo documento.
+- [x] Acrescentar cinco modelos além do clássico.
+- [x] Conferir seleção dos seis modelos e download do PDF com os dados reais.
+- [x] Primeira conta bancária com saldo automático e substituição manual, também no PDF e Excel.
+- [x] Padronizar moeda R$ nas telas e exportações, inclusive lançamentos e relatórios conforme reforçado pelo usuário.
+- [x] Integrar filtros de mês/ano e todos os meses.
+- [x] Cadastrar, editar, excluir e selecionar empresas com dados isolados, preservando os existentes.
+- [x] Testar empresas, filtros e conciliação automática/manual com acesso real.
+
+- [x] OFX: reconhecer lançamentos já importados (desmarcar e avisar)
+- [x] Guardar todos os dados na nuvem, inclusive os já registrados
